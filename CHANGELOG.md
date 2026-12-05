@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-## v0.1.0 (Initial Commit)
-=======
 ## v0.2.0 (2026-02-04)
  - Moveit 2 연동
  - rby1_isaac_moveit_config 추가
@@ -10,5 +7,3 @@
  
 
 ## v0.1.0 (2026-02-03)
-
->>>>>>> 9ddb790 (moveit and description added)
